@@ -1,8 +1,8 @@
 # Audora MCP connector
 
-Audora's remote MCP server connects an AI assistant to an artist's Audora account so it can do the release admin with them: fill in the artist profile, add tracks and albums with the metadata the stores demand, enter song credits and royalty splits, upload masters and cover art, and get a release ready to submit. The artist reviews and submits it themselves. A label account's assistant can work across the label's artists.
+Audora's remote MCP server connects an AI assistant to an artist's Audora account so it can do the release admin with them: fill in the artist profile, add tracks and albums with the metadata the stores demand, enter song credits, upload masters and cover art, and get a release ready to submit. The artist sets royalty splits themselves, and the assistant submits a release only once they allow it. A label account's assistant can work across the label's artists.
 
-Audora distributes music to Spotify, Apple Music, TikTok and 140+ stores. Connecting uses OAuth from inside the artist's own Audora account (Starter plan or up).
+Audora distributes music to Spotify, Apple Music, TikTok and 140+ stores. The artist signs in to Audora and approves what the assistant may do (OAuth). Connecting is free while they set up.
 
 - Website: https://audora.music/ai-assistant/
 - Official MCP Registry: `music.audora/audora`
@@ -13,7 +13,7 @@ The connector is hosted by Audora, so there is nothing to install. This reposito
 
 ## Connect
 
-You need an Audora account on a plan that includes the assistant.
+You need an Audora account. Connecting is free while you set up. Sending a release comes with Indie and Artist, and planning and scheduling Promo with Artist.
 
 1. In your assistant, open its connectors and pick Audora. In Claude that is Settings, Connectors. In ChatGPT it is Plugins. If Audora is not listed there yet, add a custom connector with the address `https://audora.music/mcp`.
 2. Press Connect. Audora opens and asks you to sign in.
@@ -45,7 +45,7 @@ Everything it does is listed in Audora under Settings › AI assistant, in plain
 
 ## When something does not work
 
-- **Audora says your plan does not include the assistant.** The connector is part of Audora's paid plans. Your plan is under Settings › Billing.
+- **Audora says your plan does not include something.** Sending a release comes with Indie and Artist, and Promo with Artist. Your plan is under Settings › Billing.
 - **Your assistant says a tool was not found.** It is working from an older list. Reload the connector's tools or start a new chat.
 - **It says it may not schedule, spend or submit.** That switch is off. Turn it on under Settings › AI assistant, or do that step yourself in Audora.
 - **You want to disconnect.** Remove the assistant under Settings › AI assistant.
